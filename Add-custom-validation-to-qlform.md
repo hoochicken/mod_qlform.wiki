@@ -1,0 +1,1 @@
+There are two ways of adding a validation to qlform: (1) as single rules to certain form fields, (2) Global form validation.
